@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.WebView?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.online_movie_app.TrailerController"
+      spacing="10"
+      stylesheets="@dark.css"
+      styleClass="root"
+      fillWidth="true">
+
+    <Label text="Trailer Preview"
+           style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+    <!-- Trailer WebView -->
+    <ScrollPane hbarPolicy="ALWAYS" vbarPolicy="NEVER" fitToHeight="true" fitToWidth="true">
+        <content>
+            <VBox spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+                <WebView fx:id="trailerWebView" prefHeight="600" prefWidth="1000"/>
+            </VBox>
+        </content>
+    </ScrollPane>
+</VBox>

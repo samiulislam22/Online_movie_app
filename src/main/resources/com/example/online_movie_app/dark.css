@@ -1,0 +1,85 @@
+/* ===== Root container ===== */
+.root {
+    -fx-background-color: #0f0f0f;   /* deep black background */
+    -fx-font-family: "Arial";
+}
+
+/* ===== Labels ===== */
+.label {
+    -fx-text-fill: #e8e8e8;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Section titles (like Watch Later, Popular, etc.) */
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* ===== TextFields (Search bar) ===== */
+.text-field {
+    -fx-background-color: #333;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #aaa;
+    -fx-background-radius: 5;
+}
+
+/* ===== Buttons (Search, Watch Later, Trailer, etc.) ===== */
+.button {
+    -fx-background-color: #E50914;   /* Netflix red */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #f40612;
+}
+
+/* ===== ListView (like Watch Later list) ===== */
+.list-view {
+    -fx-background-color: #141414;
+    -fx-control-inner-background: #141414;
+    -fx-text-fill: white;
+    -fx-selection-bar: #E50914;
+    -fx-selection-bar-text: white;
+}
+
+/* ===== ScrollPanes ===== */
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.dark-scroll {
+    -fx-background: #000000;
+    -fx-border-color: transparent;
+}
+
+/* ===== Poster images (movie thumbnails) ===== */
+.poster {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 16, 0.3, 0, 6);
+    -fx-cursor: hand;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.poster:hover {
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+}
+
+/* ===== Empty placeholders (like "No movies found") ===== */
+.empty-label {
+    -fx-text-fill: #9aa0a6;
+    -fx-font-size: 14px;
+    -fx-padding: 16 0 16 10;
+}
+
+/* ===== TilePane for movie grids ===== */
+.dark-grid {
+    -fx-padding: 20;
+    -fx-background-color: #000000;
+}
